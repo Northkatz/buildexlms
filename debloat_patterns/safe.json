@@ -1,0 +1,32 @@
+{
+  "all":[
+    "site-packages/README.txt",
+    "ctypes/macholib/README.ctypes",
+    "ctypes/macholib/fetch_macholib",
+    "ctypes/macholib/fetch_macholib.bat",
+    "email/architecture.rst",
+    "antigravity.pyc"
+  ],
+  "sys": {
+    "Windows": [
+      "_osx_support.pyc",
+      "_posixsubprocess.pyc",
+      "_aix_support.pyc"
+    ]
+  },
+  "filetypes": [
+    "pyi",
+    "pxd",
+    "c",
+    "h"
+  ],
+  "dirnames": [
+    "__pycache__"
+  ],
+  "filenames": [
+    "README.txt",
+    "readme.txt",
+    "setup.py",
+    "README.rst"
+  ]
+}

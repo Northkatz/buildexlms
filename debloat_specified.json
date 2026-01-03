@@ -1,0 +1,16 @@
+{
+  "list":[
+    "numpy/_pyinstaller",
+    "numpy/ma/API_CHANGES.txt",
+    "isapi/doc",
+    "PyWin32.chm",
+    "PySide6/doc",
+    "PySide6/glue",
+    "PySide6/include",
+    "PySide6/lib",
+    "Cryptodome/SelfTest",
+    "win32/include"
+  ]
+
+
+}
