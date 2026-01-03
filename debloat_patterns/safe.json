@@ -14,7 +14,7 @@
       "_aix_support.pyc"
     ]
   },
-  "filetypes": [
+  "extensions": [
     "pyi",
     "pxd",
     "c",
